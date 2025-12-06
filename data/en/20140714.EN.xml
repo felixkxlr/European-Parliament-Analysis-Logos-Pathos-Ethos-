@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<text id="20140714.EN" lang="en" date="2014-07-14" place="Strasbourg" edition="Revised edition">
+  <section id="creitem1" title="1. Resumption of the session"/>
+  <section id="creitem2" title="2. Approval of the minutes of the previous sitting : see Minutes"/>
+  <section id="creitem3" title="3. Statement by the President"/>
+  <section id="creitem4" title="4. Composition of Parliament : see Minutes"/>
+  <section id="creitem5" title="5. Composition of political groups : see Minutes"/>
+  <section id="creitem6" title="6. Composition of committees : see Minutes"/>
+  <section id="creitem7" title="7. Draft budget for the financial year 2015 (deadlines for tabling draft amendments)"/>
+  <section id="creitem8" title="8. Corrigenda (Rule 231): see Minutes"/>
+  <section id="creitem9" title="9. Signature of acts adopted under the ordinary legislative procedure (Rule 78): see Minutes"/>
+  <section id="creitem10" title="10. Documents received: see Minutes"/>
+  <section id="creitem11" title="11. Petitions: see Minutes"/>
+  <section id="creitem12" title="12. Order of business">
+    <intervention id="1-023-000" speaker_id="124825" name="Beatrix von STORCH" is_mep="True" mode="spoken" nationality="Germany" birth_date="1971-05-27" birth_place="Lübeck" n_party="Alternative für Deutschland (Germany)" p_group="European Conservatives and Reformists Group" m_state="DE">
+      <a text="(Der Präsident entzieht der Rednerin das Wort.)"/>
+    </intervention>
+    <intervention id="1-028-000" speaker_id="1911" name="Martin SCHULZ" is_mep="True" mode="spoken" nationality="Germany" birth_date="1955-12-20" birth_place="Hehlrath" n_party="Sozialdemokratische Partei Deutschlands (Germany)" p_group="Group of the Progressive Alliance of Socialists and Democrats in the European Parliament" m_state="DE">
+      <a text="(Das Parlament nimmt den Antrag an.)"/>
+      <a text="(Der Arbeitsplan ist somit angenommen.)"/>
+    </intervention>
+  </section>
+  <section id="creitem13" title="13. One-minute speeches on matters of political importance">
+    <intervention id="1-031-000" speaker_id="124930" name="Pál CSÁKY" is_mep="True" mode="spoken" nationality="Slovakia" birth_date="1956-03-21" birth_place="Šahy" n_party="Strana mad'arskej komunity- Magyar Közösség Pártja (Slovakia)" p_group="Group of the European People's Party (Christian Democrats)" m_state="SK">
+      <p sl="en">Mr President, I am a new Member from Slovakia and represent the Hungarian community, which makes up 10% of the total population of my country. In the two reformist governments of Slovakia I was Deputy Prime Minister and was responsible for the successful integration of my country into the European family, which would have been totally unacceptable without the support of my voters. In 2008, when the ratification process of the Lisbon Treaty was blocked in Slovakia, it was again my party, the Hungarian minority party, which was in opposition at the time, that helped to adopt this crucial document.</p>
+      <p sl="en">For these reasons, I think I can rightly ask that this Parliament devote more attention to historical European minorities. I believe that if this Parliament deals with these questions with the necessary understanding our common Europe will be stronger and more credible to its citizens.</p>
+    </intervention>
+    <intervention id="1-034-000" speaker_id="4545" name="Catherine STIHLER" is_mep="True" mode="spoken" nationality="United Kingdom" birth_date="1973-07-30" birth_place="Bellshill" n_party="Labour Party (United Kingdom)" p_group="Group of the Progressive Alliance of Socialists and Democrats in the European Parliament" m_state="GB">
+      <p sl="en">Madam President, I want to raise on the floor of this House the excellent work of Traidcraft in effectively challenging European supermarket power by highlighting the negative impact that certain supply chains can have on the poorest farmers across the world. We know that there are great benefits from fair trade. However, there are still too many unfair commercial practices which have to be exposed and tackled. Therefore I call on the European Commission, and in particular the new set of commissioners, to take urgent action to address these vitally important issues. I have had dozens of constituent inquiries: these issues matter to European citizens. After all, the test of our progress in this House will not be that we helped those who already have much but that we helped those that have so little in this world.</p>
+    </intervention>
+    <intervention id="1-039-000" speaker_id="124696" name="Andrus ANSIP" is_mep="True" mode="spoken" nationality="Estonia" birth_date="1956-10-01" birth_place="Tartu" n_party="Eesti Reformierakond (Estonia)" p_group="Group of the Alliance of Liberals and Democrats for Europe" m_state="EE">
+      <p sl="en">Madam President, today we begin a historic part-session. Tomorrow we can vote for a more democratic Europe, in which the leadership is decided by popular vote. We can accept this or we can reject it and return to backroom deals. We have but one chance to change the governance of Europe. Let us not miss it.</p>
+      <p sl="en">I call on all my colleagues to support Jean-Claude Juncker as the next President of the European Commission.</p>
+    </intervention>
+    <intervention id="1-042-000" speaker_id="125053" name="Jordi Vicent SEBASTIA TALAVERA" is_mep="True" mode="spoken" nationality="Spain" birth_date="1966-11-23" birth_place="Valencia" n_party="COMPROMIS (Spain)" p_group="Group of the Greens/European Free Alliance" m_state="ES">
+      <a text="(El orador inicia su intervención en valenciano/catalán.)"/>
+    </intervention>
+    <intervention id="1-054-000" speaker_id="23787" name="Czesław Adam SIEKIERSKI" is_mep="True" mode="spoken" nationality="Poland" birth_date="1952-10-08" birth_place="Stopnica" n_party="Polskie Stronnictwo Ludowe (Poland)" p_group="Group of the European People's Party (Christian Democrats)" m_state="PL">
+      <a text="(Przewodnicząca odebrała mówcy głos)"/>
+    </intervention>
+    <intervention id="1-057-000" speaker_id="125049" name="Maria Lidia SENRA RODRÍGUEZ" is_mep="True" mode="spoken" nationality="Spain" birth_date="1958-06-14" birth_place="Pobra do Brollón (Galiza)" n_party="Alternativa galega de esquerda en Europa (Spain)" p_group="Confederal Group of the European United Left" m_state="ES">
+      <a text="(La oradora inicia su intervención en gallego.)"/>
+    </intervention>
+  </section>
+  <section id="creitem14" title="14. Agenda of the next sitting : see Minutes"/>
+  <section id="creitem15" title="15. Closure of the sitting"/>
+</text>

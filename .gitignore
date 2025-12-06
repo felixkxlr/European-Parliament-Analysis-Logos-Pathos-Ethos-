@@ -1,0 +1,12 @@
+.venv
+__pycache__
+/data/xml_metadata.zip
+/data/interventions.csv
+/data/interventions_lg_normalized.csv
+/data/interventions_sm_normalized.csv
+/data/interventions_logos_ethos.csv
+/data/interventions_logos_ethos_pathos.csv
+/data/interventions_logos_pathos_ethos.csv
+/data/interventions_normalized_logos_pathos_ethos.csv
+/data/interventions_lg_normalized_logos_pathos_ethos.csv
+/data/interventions_sm_normalized_logos_pathos_ethos.csv

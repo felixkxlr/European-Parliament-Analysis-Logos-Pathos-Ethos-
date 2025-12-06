@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<text id="20170116.EN" lang="en" date="2017-01-16" place="Strasbourg" edition="Revised edition">
+  <section id="creitem1" title="1. Resumption of the session"/>
+  <section id="creitem2" title="2. Tribute">
+    <intervention id="1-006-000" speaker_id="1911" name="Martin SCHULZ" is_mep="True" mode="spoken" nationality="Germany" birth_date="1955-12-20" birth_place="Hehlrath" n_party="Sozialdemokratische Partei Deutschlands (Germany)" p_group="Group of the Progressive Alliance of Socialists and Democrats in the European Parliament" m_state="DE">
+      <a text="(Das Parlament erhebt sich zu einer Schweigeminute.)"/>
+    </intervention>
+  </section>
+  <section id="creitem3" title="3. Approval of the minutes of the previous sitting: see Minutes"/>
+  <section id="creitem4" title="4. Composition of Parliament: see Minutes"/>
+  <section id="creitem5" title="5. Verification of credentials: see Minutes"/>
+  <section id="creitem6" title="6. Composition of political groups: see Minutes"/>
+  <section id="creitem7" title="7. Request for waiver of immunity: see Minutes"/>
+  <section id="creitem8" title="8. Closure of judicial proceedings against a Member in a Member State: see Minutes"/>
+  <section id="creitem9" title="9. Composition of committees and delegations: see Minutes"/>
+  <section id="creitem10" title="10. Announcement of the candidates for election to the office of President">
+    <intervention id="1-015-000" speaker_id="1911" name="Martin SCHULZ" is_mep="True" mode="spoken" nationality="Germany" birth_date="1955-12-20" birth_place="Hehlrath" n_party="Sozialdemokratische Partei Deutschlands (Germany)" p_group="Group of the Progressive Alliance of Socialists and Democrats in the European Parliament" m_state="DE">
+      <a text="(Beifall)"/>
+    </intervention>
+  </section>
+  <section id="creitem11" title="11. Documents received: see Minutes"/>
+  <section id="creitem12" title="12. Agenda for next sitting: see Minutes"/>
+  <section id="creitem13" title="13. Closure of the sitting"/>
+</text>

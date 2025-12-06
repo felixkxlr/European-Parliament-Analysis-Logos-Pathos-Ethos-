@@ -1,0 +1,29 @@
+categories:
+  number:
+    description: "Allgemeine numerische Ausdrücke."
+    patterns:
+      # Findet Zahlen wie 5, 5.5, 5,000, 5.000.000
+      - name: "numeric_value"
+        regex: "\\b\\d+[\\d.,]*\\b"
+
+  percent:
+    description: "Prozentangaben."
+    patterns:
+      # Symbol: "12.5 %" oder "12.5%"
+      - name: "percent_symbol"
+        regex: "\\b\\d+[\\d.,]*\\s?%"
+      
+      # Wort: "12 percent", "12 per cent"
+      - name: "percent_word"
+        regex: "\\b\\d+[\\d.,]*\\s+(percent|per\\s+cent)\\b"
+
+  currency:
+    description: "Zahlen mit Währungsangaben."
+    patterns:
+      # Nachgestellt: "50 euro", "50 USD"
+      - name: "currency_suffix"
+        regex: "\\b\\d+[\\d.,]*\\s+(eur|euro|euros?|€|dollars?|usd|£|gbp|yen|yuan)\\b"
+      
+      # Vorangestellt: "$ 50", "€ 50"
+      - name: "currency_prefix"
+        regex: "[$€£¥]\\s?\\d+[\\d.,]*\\b"
